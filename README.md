@@ -6,7 +6,34 @@ Desenvolvimento de dashboard operacional em Python e Power BI para monitoramento
 Este projeto consiste no desenvolvimento de um dashboard operacional em Python e Power BI para monitoramento de produção agrícola, com automação de processos e geração de relatórios visuais utilizando Matplotlib e Streamlit.
 
 ---
+## 📊 Visualizações do Projeto
 
+### 🔹 Dashboard Automatizado (Matplotlib)
+Relatório gerado automaticamente via Python, salvo em imagem.
+
+📸 Exemplo:
+
+![Dashboard](dashboard_2026-06-16.png)
+
+---
+
+### 🔹 Dashboard Interativo (Streamlit)
+
+Interface interativa para análise exploratória dos dados, permitindo filtros e navegação dinâmica.
+
+📸 Exemplo:
+
+streamlit_dashboard.png
+
+---
+
+### 🔹 Dashboard Power BI
+
+Versão do dashboard desenvolvida no Power BI para análise visual e apresentação executiva.
+
+📸 Exemplo:
+
+powerbi_dashboard.png
 ## 🎯 Objetivo
 - Monitorar indicadores operacionais
 - Automatizar geração de relatórios
@@ -62,4 +89,8 @@ historico/
 Os arquivos são nomeados automaticamente com a data no formato: 
 
 dashboard_YYYY-MM-DD.png
+
+## 📸 Exemplo do Dashboard
+
+![Dashboard](dashboard_2026-06-16.png)
 
