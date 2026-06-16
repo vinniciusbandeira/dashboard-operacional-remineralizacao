@@ -23,7 +23,7 @@ Interface interativa para análise exploratória dos dados, permitindo filtros e
 
 📸 Exemplo:
 
-streamlit_dashboard.png
+![Dashboard Streamlit](dashboard_streamlit.png)
 
 ---
 
@@ -33,7 +33,10 @@ Versão do dashboard desenvolvida no Power BI para análise visual e apresentaç
 
 📸 Exemplo:
 
-powerbi_dashboard.png
+![Dashboard Power BI](dashboard_pbi.png)
+
+---
+
 ## 🎯 Objetivo
 - Monitorar indicadores operacionais
 - Automatizar geração de relatórios
